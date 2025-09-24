@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+    background-image: url('https://thecannytraveler.com/wp-content/uploads/2020/03/barcelona-view-scaled.jpg');
+    background-size: cover;
+}
+
+.navbar {
+    display: block;
+    width: 100%;
+    height: 55px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.titulo-link {
+    float: left;
+    padding: 14px 16px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.bcn-logo {
+    float: right;
+    text-align: center;
+}
+
+.bcn-logo img {
+    /* height: 50px;  */
+}
+
+
+.title{
+    text-align: center;
+    padding: 20px;
+    font-size: 120px;
+    font-weight: bold;
+    color: white;
+}
+
+.links > div{
+    color: white;
+    display: inline-block;
+    width: 300px;
+    height: 300px;
+}
+.lameva{
+    /* background-color: red; */
+    /* background: linear-gradient(red, rgb(102, 0, 0)); */
+    background-image: url('https://web.archive.org/web/20160203091737im_/http://www.barcelona.cat/img/lameva-bck.png');
+    gap: 20px;
+}
+.meet{
+    background-image: url('https://web.archive.org/web/20160203091737im_/http://www.barcelona.cat/img/meet-bck.png');
+    /* background: linear-gradient(gold, rgb(144, 122, 0)); */
+}
+.ajuntament{
+    background-image: url('https://web.archive.org/web/20160203091737im_/http://www.barcelona.cat/img/ajuntament-bck.png');
+    /* background:  linear-gradient(cyan, rgb(0, 102, 204)); */
+}
+
+.lameva h3, .meet h3, .ajuntament h3{
+    margin-top: 10%;
+}
+.lameva p, .meet p, .ajuntament p{
+    margin-top: 10%;
+}
+
+.img{
+    margin-top: 20%;
+    /* background-color: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    padding-top: 7%; */
+}
+
+.publi{
+    background-color: rgba(245, 245, 245, 0.7);
+    height: 150px;
+    width: 900px;
+    text-align: center;
+    margin-top: 5%;
+    /* color: white; */
+    display: block;
+}
+
+.left{
+    float: left;
+    width: 50%;
+    height: 100%;
+    position: relative;
+}
+.mobils{
+    position: relative;
+    left: -80px;   
+}
+.left .text{
+    position: relative;
+    width: 200px;
+    top: -60%;
+    left: 50%;
+    /* font-size: 20px; */
+    font-weight: bold;
+    color: black;
+}
+.text button{
+    color: white;
+    background-color: gray;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 2,9% 1%;
+    margin-top: 5px;
+}
+
+.right{
+    float: right;
+    width: 50%;
+    height: 100%;
+    /* background-color: blue; */
+    display: block;
+    padding-top: 35px;
+}
+
+xar
+
+.right .text{
+    position: relative;
+    width: 200px;
+    top: 25%;
+    left: 50%;
+    /* font-size: 20px; */
+    font-weight: bold;
+    color: black;
+}
+
+
+/* 
+.right ul.social li img {
+    position: relative; 
+}
+.right ul.social li.pos-0 img {left: -85px; top: -6px;}
+.right ul.social li.pos-1 img {left: -53px; top: -6px;}
+.right ul.social li.pos-2 img {left: -33px; top: 21px;}
+.right ul.social li.pos-3 img {left: -53px; top: 49px;}
+.right ul.social li.pos-4 img {left: -85px; top: 49px;}
+.right ul.social li.pos-5 img {left: -103px; top: 21px;} 
+*/
+
+
+
+.ico-movil-01{
+    position: relative; 
+    left: -40px;
+}
+.ico-movil-02{
+    position: relative; 
+    top: -6px;
+}
