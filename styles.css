@@ -165,3 +165,12 @@ xar
     position: relative; 
     top: -6px;
 }
+
+@media screen and (max-width: 600px) {
+    body {
+        background-image: url('https://api.time.com/wp-content/uploads/2023/03/Worlds-Greatest-Places-Barcelona-Spain.jpg') !important;
+        background-size: cover !important;
+        background-repeat: no-repeat; /* Asegura que no se repita */
+        background-position: center; /* Centra la imagen */
+    }
+}
